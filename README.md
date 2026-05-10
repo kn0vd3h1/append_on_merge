@@ -23,4 +23,4 @@
 - Open Pull Request
 ```
 
-License: MIT
+License: MITa
